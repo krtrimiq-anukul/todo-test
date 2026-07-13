@@ -1,0 +1,6 @@
+{
+  "name": "Todo List",
+  "description": "A high-fidelity, responsive React todo application with an Express backend and durable JSON-based file storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
